@@ -1,0 +1,20 @@
+[
+    {
+        "id": "2",
+        "name": "Áo dài hiện đại",
+        "image": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcTyuY2TcaZ32SeLmjuMJ7ngO_tpMS7o3LesHLGTtfXqmQ&s=10",
+        "price": "564000"
+    },
+    {
+        "id": "3",
+        "name": "Áo dài cách tân",
+        "image": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcQ86x-QINlLAzDJBJ46egFQWi6Z6uEhasQBvvmESSCAag&s=10",
+        "price": "400000"
+    },
+    {
+        "id": "4",
+        "name": "Áo dài cưới",
+        "image": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcQ0RN2PNyVJkZBANuIAXG1CRosRJF5r5vnvXLXXaO4BBQ&s=10",
+        "price": "400000"
+    }
+]
