@@ -26,7 +26,7 @@
 
             if (isset($_SESSION['products'])) {
                 foreach ($_SESSION['products'] as $product) {
-                    echo "<li>{$product['name']} - {$product['price']} VNĐ</li>";
+                echo "<li>{$product['name']} - {$product['price']} VNĐ</li>";
                 }
             } else {
                 echo "<li>Chưa có sản phẩm nào.</li>";

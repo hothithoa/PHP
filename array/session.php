@@ -14,7 +14,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         'price' => $productprice
     ]);
 
-    header(header: 'Location: bai3_session.php');
+    header(header: 'Location: bai_3.php');
     exit;
 }
 
