@@ -1,5 +1,5 @@
 //nhập dữ liệu và hiển thị kết quả;
-
+// tạo đối tượng mới Student, truyền dữ liệu từ form vào constructor
 <?php
 require_once 'Student.php';
 

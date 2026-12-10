@@ -1,5 +1,5 @@
-//định nghĩa class Student;
-
+//định nghĩa class Student, xử lý để hiển thị thông tin sinh viên
+//khai báo class Student, có 2 thuộc tính name và age, có phương thức showInfo() để hiển thị thông tin sinh viên
 <?php
 class Student {
     public $name;

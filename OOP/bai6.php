@@ -28,7 +28,7 @@ class Student extends Person {
 
     // Ghi đè (override) phương thức showInfo()
     public function showInfo(): void {
-        parent::showInfo(); // gọi lại showInfo của lớp cha
+        parent::showInfo(); // gọi lại showInfo của lớp cha, nếu không có phần này thì sẽ không hiển thị tên và tuổi
         echo "Mã sinh viên: $this->studentId <br>";
     }
 }
